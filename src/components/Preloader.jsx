@@ -25,7 +25,13 @@ export default function Preloader({ onComplete }) {
 
   return (
     <div className={`preloader ${done ? 'is-done' : ''}`} aria-hidden={done}>
-      <div className="preloader-monogram">{COMPANY.shortTag}</div>
+      <div className="preloader-monogram">
+        <img
+          src="/logo.png"
+          alt={COMPANY.legalName}
+          className="preloader-logo-img"
+        />
+      </div>
       <div className="preloader-brand">{COMPANY.name}</div>
       <div className="preloader-bar-wrap">
         <div className="preloader-bar-fill" style={{ width: `${progress}%` }} />

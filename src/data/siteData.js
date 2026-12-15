@@ -1,5 +1,5 @@
 export const COMPANY = {
-  name: 'Alhadaf Almutmyez',
+  name: 'ALHADAF ALMUTMYEZ',
   legalName: 'Alhadaf Almutmyez Tax Consultant L.L.C',
   shortTag: 'AA',
   tagline: 'Precision Tax Architecture for the United Arab Emirates',

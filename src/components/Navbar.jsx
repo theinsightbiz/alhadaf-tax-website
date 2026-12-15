@@ -51,7 +51,11 @@ export default function Navbar({ onOpenModal }) {
             }}
             data-cursor="HOME"
           >
-            <div className="brand-emblem">{COMPANY.shortTag}</div>
+            <img
+              src="/logo.png"
+              alt={COMPANY.legalName}
+              className="brand-logo-img"
+            />
             <div className="brand-text">
               <span className="brand-name">{COMPANY.name}</span>
               <span className="brand-sub">Tax Consultant L.L.C</span>
