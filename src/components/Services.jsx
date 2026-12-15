@@ -102,7 +102,7 @@ export default function Services({ onSelectService }) {
                 <div className="service-footer">
                   <span className="service-pill">{service.highlight}</span>
                   <span className="service-open-cta">
-                    Open Dossier
+                    View Details
                     <ArrowUpRight size={15} />
                   </span>
                 </div>

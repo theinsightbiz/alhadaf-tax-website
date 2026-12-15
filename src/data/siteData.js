@@ -396,6 +396,29 @@ export const FIRM_PILLARS = [
   },
 ];
 
+export const LEADERSHIP_TEAM = [
+  {
+    id: 'sami-joseph',
+    index: '01',
+    initials: 'SJ',
+    name: 'Sami Joseph',
+    role: 'Chief Operating Officer',
+    image: '/sami-joseph.jpg',
+    bio: 'Sami Joseph brings professional tax experience across the UK and UAE, supported by a background in Economics and International Accounting. His work focuses on helping businesses understand complex tax matters and translate technical requirements into practical action.',
+    specialties: ['UK & UAE Tax', 'International Accounting', 'Advisory Delivery'],
+  },
+  {
+    id: 'hrithik-raj',
+    index: '02',
+    initials: 'HR',
+    name: 'Hrithik Raj',
+    role: 'Chief Executive Officer',
+    image: '/hrithik-raj.jpg',
+    bio: "Hrithik Raj leads Alhadaf Almutmyez Tax Consultant L.L.C. His focus is on the firm's strategic direction, institutional development, and long-term client relationships.",
+    specialties: ['Strategic Direction', 'Institutional Growth', 'Client Partnerships'],
+  },
+];
+
 export const FAQ_CATEGORIES = ['All', 'Corporate Tax', 'VAT', 'Free Zones', 'Audits & Penalties'];
 
 export const FAQS = [
